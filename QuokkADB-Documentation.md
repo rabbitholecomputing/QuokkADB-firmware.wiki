@@ -1,7 +1,7 @@
 # QuokkADB
 A USB keyboard and mouse to ADB (Apple Desktop Bus) keyboard and mouse emulator.
 The firmware is based upon ADBuino, but ported to run on the RP2040 microcontroller by Rabbit Hole Computing
-.
+
 ## How to use
 1. Attach any USB keyboards/mice to your QuokkADB.
 2. Before powering on your Macintosh, make sure the QuokkADB is plugged into the ADB chain and
@@ -22,8 +22,7 @@ The stack port carries all four ADB signals.
     - pin 3 GND
     - pin 4 +5V ADB power
 
-
-![QuokkADB picture](images/quokkadb.jpg)
+[[https://github.com/rabbitholecomputing/QuokkADB-firmware/blob/94cd9194009989afbb51ae8fda28dda5f532d30f/images/quokkadb.jpg|alt=QuokkADB picture]]
 
 ## Special Key-combos
 The special keyboad commands start with `CTRL + SHIFT + CAPS LOCK` and a letter key.  Example: `CTRL + SHIFT + CAPS LOCK + V` ghost types the firmware version.
@@ -50,7 +49,9 @@ Press `Ctrl + Shift + CapsLock + V` and the firmware version will be ghost typed
 To change the firmware do the following:
 1. Disconnect the ADB ports, and the QuokkADB stack port on the QuokkADB
 2. Short the two boot loader contacts labeled "BOOTLDR" using a metal object such as a paperclip, tweezers, or a jumpered two-pin header strip.
-![Boot loader pins](images/quokkadb-bootloader.jpg)
+![Boot loader pins](https://github.com/rabbitholecomputing/QuokkADB-firmware/blob/94cd9194009989afbb51ae8fda28dda5f532d30f/images/quokkadb-bootloader.jpg)
+
+
 3. Connect a USB A to USB A cable to the QuokkADB USB port and
 the computer with the `.uf2` file on it. Firmware can be downloaded from [here](https://github.com/rabbitholecomputing/QuokkADB-firmware/releases).
 1. Once connected a mass storage device drive should be mounted on the computer (at this point the boot loader contacts can be 
