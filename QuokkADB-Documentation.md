@@ -53,7 +53,7 @@ To change the firmware do the following:
 
 
 3. Connect a USB A to USB A cable to the QuokkADB USB port and
-the computer with the `.uf2` file on it. Firmware can be downloaded from [here](https://github.com/rabbitholecomputing/QuokkADB-firmware/releases).
+the computer with the `.uf2` file on it. Firmware can be downloaded from [here](https://github.com/rabbitholecomputing/QuokkADB-firmware/releases/latest).
 1. Once connected a mass storage device drive should be mounted on the computer (at this point the boot loader contacts can be 
 disconnected).  
 1. Copy the `.uf2` to the new drive
