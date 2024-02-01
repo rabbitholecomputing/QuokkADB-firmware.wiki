@@ -48,7 +48,8 @@ The firmware version can be found by opening up an empty text document or progra
 Press `Ctrl + Shift + CapsLock + V` and the firmware version will be ghost typed.
 To change the firmware do the following:
 1. Disconnect the ADB ports, and the QuokkADB stack port on the QuokkADB
-2. Short the two boot loader contacts labeled "BOOTLDR" using a metal object such as a paperclip, tweezers, or a jumpered two-pin header strip.
+2. Short the two boot loader contacts labeled "BOOTLDR" either by closing the jumper on the provided two-pin header strip ,or by metal object such as a paperclip, tweezers. Once the QuokkADB is plugged in via the provided USB-A to USB-A cable,  the jumper must be removed/opened. If it is not, the QuokkADB will not boot the newly-flashed firmware. 
+
 ![Boot loader pins](https://github.com/rabbitholecomputing/QuokkADB-firmware/blob/94cd9194009989afbb51ae8fda28dda5f532d30f/images/quokkadb-bootloader.jpg)
 
 
