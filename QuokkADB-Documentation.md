@@ -45,7 +45,7 @@ power ups.
 
 ## Flashing firmware updates 
 The firmware version can be found by opening up an empty text document or program that allows typing. 
-Press `Ctrl + Shift + CapsLock + V` and the firmware version will be ghost typed.
+Press `CTRL + SHIFT + CAPS LOCK + V` and the firmware version will be ghost type on the computer.
 To change the firmware do the following:
 1. Disconnect the ADB ports, and the QuokkADB stack port on the QuokkADB
 2. Short the two boot loader contacts labeled "BOOTLDR" either by closing the jumper on the provided two-pin header strip ,or by metal object such as a paperclip, tweezers. Once the QuokkADB is plugged in via the provided USB-A to USB-A cable,  the jumper must be removed/opened. If it is not, the QuokkADB will not boot the newly-flashed firmware. 
