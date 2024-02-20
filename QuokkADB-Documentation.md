@@ -25,10 +25,17 @@ The stack port carries all four ADB signals.
 [[https://github.com/rabbitholecomputing/QuokkADB-firmware/blob/94cd9194009989afbb51ae8fda28dda5f532d30f/images/quokkadb.jpg|alt=QuokkADB picture]]
 
 ## Special Key-combos
-The special keyboad commands start with `CTRL + SHIFT + CAPS LOCK` and a letter key.  Example: `CTRL + SHIFT + CAPS LOCK + V` ghost types the firmware version.
+The special keyboard commands is `CTRL + SHIFT + CAPS LOCK` and a letter key.  
+There is an alternate keyboard command, `CTRL + CMD + OPTION` and a letter key, if the previous key combination
+isn't compatible with the keyboard.
+
+Example: `CTRL + SHIFT + CAPS LOCK + V` ghost types the firmware version.
+
+The letter keys are as follows:
  - `P` - Ghost types the current settings and a list of the special keys
  - `V` - Ghost types firmware version
- - `L` - Led status toggle on/off . This controls whether the LED blinks when accessing the ADB bus or remains off for light sensitive situations.
+ - `K` - Swap the `Option` with the `Command` key. This allows PC keyboards to have the same layout as Apple keyboards.
+ - `L` - Led status toggle on/off. This controls whether the LED blinks when accessing the ADB bus or remains off for light sensitive situations.
  - `+` - Increases the sensitivity of the mouse - blinks the new divisor setting 
  - `-` - Decreases the sensitivity of the mouse - blinks the new divisor setting
  - `S` - Saves the current settings to flash so they stick on future power ups
@@ -45,7 +52,7 @@ power ups.
 
 ## Flashing firmware updates 
 The firmware version can be found by opening up an empty text document or program that allows typing. 
-Press `CTRL + SHIFT + CAPS LOCK + V` and the firmware version will be ghost type on the computer.
+Press `CTRL + SHIFT + CAPS LOCK + V` or `CTRL + CMD + OPTION + V` and the firmware version will be ghost type on the computer.
 To change the firmware do the following:
 1. Disconnect the ADB ports, and the QuokkADB stack port on the QuokkADB
 2. Short the two boot loader contacts labeled "BOOTLDR" either by closing the jumper on the provided two-pin header strip ,or by metal object such as a paperclip, tweezers. Once the QuokkADB is plugged in via the provided USB-A to USB-A cable,  the jumper must be removed/opened. If it is not, the QuokkADB will not boot the newly-flashed firmware. 
